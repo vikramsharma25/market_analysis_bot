@@ -1,0 +1,9 @@
+ccxt
+matplotlib
+numpy
+pandas
+questionary
+requests
+rich
+scipy
+smartmoneyconcepts

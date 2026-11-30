@@ -1,0 +1,93 @@
+{
+    "data_source": "ccxt",
+    "exchange": "binance",
+    "symbol": "BTC/USDT",
+    "timeframe": "1h",
+    "htf_timeframe": "4h",
+    "candles_limit": 1000,
+    "selected_modules": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        25,
+        26,
+        27,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        42
+    ],
+    "use_learned_rules": true,
+    "ema": {
+        "fast": 20,
+        "mid": 50,
+        "slow": 200
+    },
+    "support_resistance": {
+        "swing_window": 5,
+        "cluster_pct": 0.3,
+        "lookback": 200
+    },
+    "fvg": {
+        "min_gap_pct": 0.05,
+        "lookback": 100,
+        "max_show": 3
+    },
+    "volume": {
+        "ma_period": 20,
+        "spike_multiplier": 2.0
+    },
+    "patterns": {
+        "tolerance_pct": 0.5,
+        "swing_window": 5,
+        "lookback": 150
+    },
+    "order_blocks": {
+        "lookback": 150,
+        "atr_period": 14,
+        "impulse_atr_multiplier": 1.5,
+        "min_consecutive": 3,
+        "zone_type": "full",
+        "max_per_side": 3,
+        "swing_length": 10
+    },
+    "indicators": {
+        "rsi_period": 14,
+        "rsi_overbought": 70,
+        "rsi_oversold": 30,
+        "macd": [
+            12,
+            26,
+            9
+        ],
+        "bb_period": 20,
+        "bb_std": 2,
+        "atr_period": 14,
+        "supertrend": [
+            10,
+            3.0
+        ]
+    },
+    "risk": {
+        "capital": 1000.0,
+        "risk_pct": 1.0,
+        "atr_sl_multiplier": 1.5,
+        "rr_targets": [
+            1.0,
+            2.0,
+            3.0
+        ]
+    }
+}

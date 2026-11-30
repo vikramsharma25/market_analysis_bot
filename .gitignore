@@ -1,0 +1,22 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+libs/
+
+# Generated data, logs, and runtime state
+*.csv
+paper_state.json
+paper_state.json.bak
+paper_state.json.corrupt
+learned_rules.json
+chart_images/
+tv_exports/
+learning/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
